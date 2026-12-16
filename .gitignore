@@ -10,6 +10,7 @@
 !**/evidence/screenshots/*.jpeg
 !**/evidence/screenshots/*.webp
 !**/evidence/screenshots/*.gif
+!**/evidence/diagram/*.png
 !**/evidence/demo/*.mp4
 !**/evidence/demo/*.webm
 !**/evidence/demo/*.mov

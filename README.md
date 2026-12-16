@@ -13,6 +13,11 @@ A C# console app that manages a small company database: departments, employees, 
 
 *The same demo as a [30-second video](evidence/demo/company-management-demo.mp4).*
 
+<!-- After the YouTube upload (Unlisted), replace this comment with:
+*A 1-minute 21-second walkthrough with captions: [watch on YouTube](https://youtu.be/<id>).* -->
+<!-- At go-live (page Public), add:
+*Case study with the full story: [ahmed20abozaid24-sudo.github.io/company-management](https://ahmed20abozaid24-sudo.github.io/company-management/).* -->
+
 ## The problem
 
 The assignment: model a company with at least three entities (Employee, Department, Project), link them with real relationships (one-to-many and many-to-many), and give the user Add, Update, Delete and Display for each one. It should work from one console screen that loops back to the menu, and it should never crash on bad input or a database error.
@@ -27,6 +32,10 @@ The assignment: model a company with at least three entities (Employee, Departme
 ![The main menu](evidence/screenshots/company-management-menu.png)
 
 ![The employee list with age, salary and department](evidence/screenshots/company-management-employees.png)
+
+## How it fits together
+
+![The console menus call the input readers; AppDbContext (EF Core, code first) saves each change to company.db in SQLite. Below: the delete rules, the many-to-many join and the salary stored as TEXT](evidence/diagram/company-management-diagram.png)
 
 ## Data model
 
