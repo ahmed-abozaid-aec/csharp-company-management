@@ -14,8 +14,8 @@ A C# console app that manages a small company database: departments, employees, 
 *The same demo as a [30-second video](evidence/demo/company-management-demo.mp4).*
 
 *A 1-minute 21-second walkthrough with captions: [watch on YouTube](https://youtu.be/V_9lp_D6Sbs).*
-<!-- At go-live (page Public), add:
-*Case study with the full story: [ahmed20abozaid24-sudo.github.io/company-management](https://ahmed20abozaid24-sudo.github.io/company-management/).* -->
+
+*Case study with the full story: [portfolio page](https://ahmed-abozaid-aec.github.io/company-management/).*
 
 ## The problem
 
@@ -126,4 +126,4 @@ Errors are caught by a `try-catch` around every menu action and shown as `Error:
 
 ---
 
-[Ahmed Abozaid](https://github.com/ahmed20abozaid24-sudo) · BIM Developer · [Portfolio](https://ahmed20abozaid24-sudo.github.io/) · Project documentation only. Source code is not included.
+[Ahmed Abozaid](https://github.com/ahmed-abozaid-aec) · BIM Developer · [Portfolio](https://ahmed-abozaid-aec.github.io/) · Project documentation only. Source code is not included.
