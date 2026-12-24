@@ -11,11 +11,11 @@ A C# console app that manages a small company database: departments, employees, 
 
 ![Adding an employee (age 17 is refused), the employee list, assigning an employee to a project, the project list, and a refused delete](evidence/screenshots/company-management-demo.gif)
 
-*The same demo as a [30-second video](evidence/demo/company-management-demo.mp4).*
+**[▶ Watch the 81-second walkthrough on YouTube](https://youtu.be/V_9lp_D6Sbs)**: the menus, the input checks, the employee list, the assignment to a project and the data saved to SQLite.
 
-*A 1-minute 21-second walkthrough with captions: [watch on YouTube](https://youtu.be/V_9lp_D6Sbs).*
+**[Read the full case study](https://ahmed-abozaid-aec.github.io/company-management/)** on the portfolio website.
 
-*Case study with the full story: [portfolio page](https://ahmed-abozaid-aec.github.io/company-management/).*
+*Short version: [30-second demo clip](evidence/demo/company-management-demo.mp4).*
 
 ## The problem
 
