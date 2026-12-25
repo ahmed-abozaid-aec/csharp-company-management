@@ -7,7 +7,7 @@
 
 A C# console app that manages a small company database: departments, employees, projects, and which employees work on which project. The data is kept in a local SQLite file through Entity Framework Core (code first, with migrations).
 
-*Individual project. ITI BIM Automation Developer program, final project of the C# course.*
+*Individual project. ITI BIM Automation Development Track, final project of the C# course.*
 
 ![Adding an employee (age 17 is refused), the employee list, assigning an employee to a project, the project list, and a refused delete](evidence/screenshots/company-management-demo.gif)
 
